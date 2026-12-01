@@ -1,0 +1,6 @@
+{
+  "name": "Chennai FloodOps",
+  "description": "Agentic AI-powered disaster assessment and emergency response system for Chennai floods using satellite, UAV, and geodata with <=10 m georeferencing accuracy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
